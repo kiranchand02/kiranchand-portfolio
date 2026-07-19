@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiran Chand | Portfolio</title>
+<meta name="description" content="Kiran Chand - Aspiring Software Engineer. Portfolio of projects in AI, blockchain, and full-stack development.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="shortcut icon" href="images/favicon.ico">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+
+<!-- ===================== LOADER ===================== -->
+<div class="loader" id="loader">
+  <p class="loader-text">KIRAN CHAND</p>
+</div>
+
+<!-- ===================== SCROLL PROGRESS ===================== -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ===================== NAVIGATION ===================== -->
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="crest">
+      <span class="crest-ring">KC</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about" data-nav-link data-target="about">About</a>
+      <a href="#expertise" data-nav-link data-target="expertise">Skills</a>
+      <a href="#portfolio" data-nav-link data-target="portfolio">Projects</a>
+      <a href="#credentials" data-nav-link data-target="credentials">Certifications</a>
+      <a href="#contact" data-nav-link data-target="contact">Contact</a>
+      <a href="files/Kiran_Chand_Resume.pdf" class="nav-resume resume-trigger" id="resumeLink" download="Kiran_Chand_Resume.pdf">Resume</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1 class="hero-name">Kiran<br>Chand</h1>
+      <p class="hero-role">Aspiring Software Engineer</p>
+      <p class="hero-tagline"><em>Building intuitive software solutions with modern web technologies and artificial intelligence.</em></p>
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn btn-fill">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        <a href="files/Kiran_Chand_Resume.pdf" class="btn btn-text resume-trigger" download="Kiran_Chand_Resume.pdf">Download Resume</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="photo-frame">
+        <img src="images/Profile.png" alt="Portrait of Kiran Chand">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="section" id="about" data-reveal="up">
+<div class="section-inner">
+    <div class="section-label">
+      <h2>About</h2>
+    </div>
+    <div class="about-body">
+      <p>A recent BCA graduate with a steady interest in software development, web technologies, design, and Artificial Intelligence.</p>
+      <p>I enjoy building functional, user-friendly applications while continuously learning new technologies and exploring innovative solutions to real-world problems.</p>
+      <p>I'm currently looking for opportunities to apply my skills professionally, gain hands-on experience, and grow as a software engineer.</p>
+      <div class="about-facts">
+        <div><span class="fact-label">Location</span>Pithoragarh, Uttarakhand</div>
+        <div><span class="fact-label">Education</span>BCA, Graphic Era Deemed to be University — 2026</div>
+        <div><span class="fact-label">Status</span>Open to opportunities</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section class="section alt" id="expertise" data-reveal="fade">
+  <div class="section-inner">
+    <div class="section-label">
+      <h2>Technical Skills &amp; Tools</h2>
+    </div>
+    <div class="expertise-grid">
+      <div class="expertise-col">
+        <h3>Languages</h3>
+        <p>C &nbsp;·&nbsp; C++ &nbsp;·&nbsp; Java &nbsp;·&nbsp; Python &nbsp;·&nbsp; JavaScript</p>
+      </div>
+      <div class="expertise-col">
+        <h3>Frontend</h3>
+        <p>HTML5 &nbsp;·&nbsp; CSS3 &nbsp;·&nbsp; React.js &nbsp;·&nbsp; Material UI &nbsp;·&nbsp; Bootstrap</p>
+      </div>
+      <div class="expertise-col">
+        <h3>Backend</h3>
+        <p>Node.js &nbsp;·&nbsp; Express.js &nbsp;·&nbsp; Flask &nbsp;·&nbsp; FastAPI</p>
+      </div>
+      <div class="expertise-col">
+        <h3>Artificial Intelligence</h3>
+        <p>PyTorch &nbsp;·&nbsp; Hugging Face Transformers &nbsp;·&nbsp; BLIP &nbsp;·&nbsp; Pillow (PIL)</p>
+      </div>
+       <div class="expertise-col">
+        <h3>Database</h3>
+        <p>MySQL</p>
+      </div>
+      <div class="expertise-col">
+        <h3>Tools &amp; Platforms</h3>
+        <p> Git &amp; GitHub &nbsp;·&nbsp; Visual Studio Code &nbsp;·&nbsp; Android Studio &nbsp;·&nbsp; IntelliJ IDEA</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section class="section" id="portfolio" data-reveal="fade">
+  <div class="section-inner">
+    <div class="section-label">
+      <h2>Selected Projects</h2>
+    </div>
+
+    <div class="work-list">
+
+      <article class="work-card" data-reveal="left">
+        <div class="work-shots">
+          <button class="shot" style="--i:0" data-full="images/projects/homepage.png" aria-label="View VisionCaption AI screenshot 1">
+            <img src="images/projects/homepage.png" alt="VisionCaption AI screenshot 1" loading="lazy">
+          </button>
+          <button class="shot" style="--i:1" data-full="images/projects/upload.png" aria-label="View VisionCaption AI screenshot 2">
+            <img src="images/projects/upload.png" alt="VisionCaption AI screenshot 2" loading="lazy">
+          </button>
+          <button class="shot" style="--i:2" data-full="images/projects/caption.png" aria-label="View VisionCaption AI screenshot 3">
+            <img src="images/projects/caption.png" alt="VisionCaption AI screenshot 3" loading="lazy">
+          </button>
+        </div>
+        <div class="work-body">
+          <div class="work-head">
+            <h3>VisionCaption AI</h3>
+          </div>
+          <p>An AI-powered web application that generates descriptive captions for any uploaded image, built on the BLIP image-captioning model. This project strengthened my understanding of AI model integration, computer vision, image processing, and full-stack web development with Python and Flask.</p>
+          <p class="work-tech"><em>Python · Flask · PyTorch · Hugging Face Transformers · BLIP · Pillow · HTML5 · CSS3 · JavaScript</em></p>
+          <a class="work-link" href="https://github.com/kiranchand02/VisionCaption-AI.git" target="_blank" rel="noopener">View on GitHub <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+      <article class="work-card" data-reveal="left">
+        <div class="work-shots">
+          <button class="shot" style="--i:0" data-full="images/projects/login-page.png" aria-label="View Pet Adoption screenshot 1">
+            <img src="images/projects/login-page.png" alt="Pet Adoption &amp; Care Management System screenshot 1" loading="lazy">
+          </button>
+          <button class="shot" style="--i:1" data-full="images/projects/admin-dashboard.png" aria-label="View Pet Adoption screenshot 2">
+            <img src="images/projects/admin-dashboard.png" alt="Pet Adoption &amp; Care Management System screenshot 2" loading="lazy">
+          </button>
+          <button class="shot" style="--i:2" data-full="images/projects/pet-management.png" aria-label="View Pet Adoption screenshot 3">
+            <img src="images/projects/pet-management.png" alt="Pet Adoption &amp; Care Management System screenshot 3" loading="lazy">
+          </button>
+        </div>
+        <div class="work-body">
+          <div class="work-head">
+            <h3>Pet Adoption &amp; Care Management System</h3>
+          </div>
+          <p>A full-stack platform that simplifies the pet adoption process, with features for pet records, adoption requests, shelter management, and donations. Designed end-to-end with a responsive interface, structured database architecture, and an AI-powered veterinary assistant to enhance pet care support.</p>
+          <p class="work-tech"><em>React 18 · TypeScript · Material UI · Node.js · Express.js · MySQL</em></p>
+          <a class="work-link" href="https://github.com/kiranchand02/Pet-Adoption-and-Care-Management-System.git" target="_blank" rel="noopener">View on GitHub <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+      <article class="work-card" data-reveal="left">
+        <div class="work-shots">
+          <button class="shot" style="--i:0" data-full="images/projects/LoginPage.png" aria-label="View Decentralized Voting screenshot 1">
+            <img src="images/projects/LoginPage.png" alt="Decentralized Voting System screenshot 1" loading="lazy">
+          </button>
+          <button class="shot" style="--i:1" data-full="images/projects/AdminPortal.png" aria-label="View Decentralized Voting screenshot 2">
+            <img src="images/projects/AdminPortal.png" alt="Decentralized Voting System screenshot 2" loading="lazy">
+          </button>
+          <button class="shot" style="--i:2" data-full="images/projects/VotingPage.png" aria-label="View Decentralized Voting screenshot 3">
+            <img src="images/projects/VotingPage.png" alt="Decentralized Voting System screenshot 3" loading="lazy">
+          </button>
+        </div>
+        <div class="work-body">
+          <div class="work-head">
+            <h3>Decentralized Voting System</h3>
+          </div>
+          <p>A secure, blockchain-based voting application on Ethereum. Administrators manage elections while voters cast ballots through smart contracts, keeping every vote tamper-proof and every voter authenticated without a central authority.</p>
+          <p class="work-tech"><em>Solidity · Ethereum · Web3.js · Truffle · MetaMask · Express.js · FastAPI · MySQL</em></p>
+          <a class="work-link" href="https://github.com/kiranchand02/Decentralized-Voting-System.git" target="_blank" rel="noopener">View on GitHub <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+      <article class="work-card" data-reveal="left">
+        <div class="work-shots">
+          <button class="shot" style="--i:0" data-full="images/projects/algorith-dropdown.png" aria-label="View CPU Scheduling Simulator screenshot 1">
+            <img src="images/projects/algorith-dropdown.png" alt="CPU Scheduling Simulator screenshot 1" loading="lazy">
+          </button>
+          <button class="shot" style="--i:1" data-full="images/projects/gantt-output.png" aria-label="View CPU Scheduling Simulator screenshot 2">
+            <img src="images/projects/gantt-output.png" alt="CPU Scheduling Simulator screenshot 2" loading="lazy">
+          </button>
+          <button class="shot" style="--i:2" data-full="images/projects/charts.png" aria-label="View CPU Scheduling Simulator screenshot 3">
+            <img src="images/projects/charts.png" alt="CPU Scheduling Simulator screenshot 3" loading="lazy">
+          </button>
+        </div>
+        <div class="work-body">
+          <div class="work-head">
+            <h3>CPU Scheduling Simulator</h3>
+          </div>
+          <p>A browser-based simulator that visualizes FCFS, SJF, SRJF, Round Robin, and Priority scheduling algorithms. It calculates and charts key performance metrics like waiting time, turnaround time, and CPU utilization — transforming operating systems concepts into an interactive learning experience.</p>
+          <p class="work-tech"><em>HTML · CSS · JavaScript · Bootstrap · Chart.js · MathJax</em></p>
+          <a class="work-link" href="https://github.com/kiranchand02/CPU-Scheduling-Simulator.git" target="_blank" rel="noopener">View on GitHub <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CERTIFICATIONS ===================== -->
+<section class="section alt" id="credentials" data-reveal="right">
+  <div class="section-inner">
+    <div class="section-label">
+      <h2>Certifications</h2>
+    </div>
+    <div class="cred-list">
+    <div class="cred-row">
+  <div>
+    <div class="cred-name">Website Design &amp; Development Internship</div>
+    <div class="cred-issuer">Internship Studio<br>— Built responsive web interfaces using HTML, CSS, JavaScript, Bootstrap, and React; completed a final front-end project.</div>
+  </div>
+  <div class="cred-date">Feb – Mar 2026</div>
+</div>
+      <div class="cred-row">
+        <div>
+          <div class="cred-name">Software Engineering Job Simulation</div>
+          <div class="cred-issuer">JPMorgan Chase &amp; Co. — via Forage</div>
+        </div>
+        <div class="cred-date">June 2026</div>
+      </div>
+      <div class="cred-row">
+        <div>
+          <div class="cred-name">Human Computer Interaction (Elite)</div>
+          <div class="cred-issuer">NPTEL — IIIT Delhi, via SWAYAM</div>
+        </div>
+        <div class="cred-date">Jan – Apr 2026</div>
+      </div>
+      <div class="cred-row">
+        <div>
+          <div class="cred-name">Cyber Job Simulation</div>
+          <div class="cred-issuer">Deloitte Australia — via Forage</div>
+        </div>
+        <div class="cred-date">October 2025</div>
+      </div>
+      <div class="cred-row">
+        <div>
+          <div class="cred-name">Meta Front-End Developer</div>
+          <div class="cred-issuer">Coursera</div>
+        </div>
+        <div class="cred-date">July 2025</div>
+      </div>
+      <div class="cred-row">
+        <div>
+          <div class="cred-name">Introduction to Generative AI</div>
+          <div class="cred-issuer">Google Cloud</div>
+        </div>
+        <div class="cred-date">January 2025</div>
+      </div>
+      <div class="cred-row">
+        <div>
+          <div class="cred-name">Introduction to Image Generation</div>
+          <div class="cred-issuer">Google Cloud</div>
+        </div>
+        <div class="cred-date">January 2025</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="contact" id="contact" data-reveal="up">
+  <div class="section-inner">
+    <h2 class="contact-headline">Let's Build Something<br>Together</h2>
+    <p class="contact-sub">I'd love to discuss opportunities, projects, or collaborations.</p>
+    <div class="contact-links">
+      <a href="mailto:kiranchandg14@gmail.com" class="contact-link">
+        <span class="c-label">Email</span>
+        <span class="c-value">kiranchandg14@gmail.com</span>
+      </a>
+      <a href="https://linkedin.com/in/kiran-chand04" target="_blank" rel="noopener" class="contact-link">
+        <span class="c-label">LinkedIn</span>
+        <span class="c-value">linkedin.com/in/kiran-chand04</span>
+      </a>
+      <a href="https://github.com/kiranchand02" target="_blank" rel="noopener" class="contact-link">
+        <span class="c-label">GitHub</span>
+        <span class="c-value">github.com/kiranchand02</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>Designed &amp; Developed by Kiran Chand</p>
+  <p>&copy; <span id="year"></span> All rights reserved.</p>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<!-- ===================== LIGHTBOX ===================== -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">✕</button>
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
