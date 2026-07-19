@@ -4,7 +4,7 @@ Welcome to my personal portfolio website!
 
 This portfolio is built from scratch with vanilla HTML, CSS, and JavaScript . It showcases my projects, technical skills, certifications, and contact details in a clean, responsive layout.
 
-**🚀 Live site:** [hosting link here]
+**🚀 Live site:** https://kiranchand02.github.io/kiranchand-portfolio/
 
 ---
 
@@ -54,6 +54,7 @@ portfolio-website/
 │       └── (project screenshots)
 ├── files/
 │   └── Kiran_Chand_Resume.pdf
+├──screenshots/
 └── README.md
 ```
 
