@@ -167,6 +167,8 @@ h1,h2,h3{ font-family:var(--font-display); font-weight:600; }
   color: var(--navy-soft);
   margin-top: 14px;
   margin-bottom: 4px;
+  white-space: nowrap;
+  width: max-content;
 }
 .hero-tagline{
   margin-top:22px;
