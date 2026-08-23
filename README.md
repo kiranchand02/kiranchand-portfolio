@@ -11,7 +11,7 @@ This portfolio is built from scratch with vanilla HTML, CSS, and JavaScript . It
 ## 📸 Preview
  
 **Hero**
-![Portfolio hero section](screenshots/hero.png)
+![Portfolio hero section](screenshots/hero.png?v=2)
  
 **Projects**
 ![Portfolio projects section](screenshots/projects.png)
